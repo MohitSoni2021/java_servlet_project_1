@@ -1,0 +1,33 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+
+  <servlet>
+    <servlet-name>StudentServlet</servlet-name>
+    <servlet-class>com.user.StudentServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>StudentServlet</servlet-name>
+    <url-pattern>/students</url-pattern>
+  </servlet-mapping>
+
+  <!-- Map /serverfile → server.jsp -->
+  <servlet>
+    <servlet-name>serverJsp</servlet-name>
+    <jsp-file>/server.jsp</jsp-file>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>serverJsp</servlet-name>
+    <url-pattern>/serverfile</url-pattern>
+  </servlet-mapping>
+
+  <!-- welcome file -->
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+
+</web-app>
